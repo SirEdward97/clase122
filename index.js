@@ -34,5 +34,5 @@ app.get('/listadoclientes', clienteController.vistaListadoClientes);
 
 const PORT = process.env.PORT || 8000;
 app.listen(PORT, () => {
-  console.log(`Servidor corriendo en el puerto http://localhost:${PORT}/listadoclientes`);
+  console.log(`Servidor corriendo en el puerto http://localhost:${PORT}/`);
 });

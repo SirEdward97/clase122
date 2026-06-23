@@ -1,10 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+  
 <head>
    <%- include('../partials/head'); %>
 </head>
+<header>
+        <%- include('../partials/header'); %>
+</header>
+
 <body class="container">
+
+
    <main>
+
        <div class="jumbotron">
          <h1>Listado de Clientes</h1>
          <% if (clientes && clientes.length > 0) { %>
@@ -14,6 +22,7 @@
                          <th>Nombre</th>
                          <th>Email</th>
                          <th>Teléfono</th>
+                         <th>Acciones</th>
                      </tr>
                  </thead>
                  <tbody>
@@ -22,6 +31,13 @@
                          <td><%= cliente.nombre %></td>
                          <td><%= cliente.email %></td>
                          <td><%= cliente.telefono || 'No registra' %></td>
+                         <td>
+
+                                <button type="button" class="btn btn-outline-success">Ver Detalle</button>
+                                <button type="button" class="btn btn-outline-primary">Editar</button>
+                                <button type="button" class="btn btn-outline-danger">Eliminar</button>
+                            </td>
+
                      </tr>
                      <% }); %>
                  </tbody>
